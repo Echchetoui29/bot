@@ -15,7 +15,7 @@ def index():
 @app.route('/send', methods=['POST'])
 def send():
     py_files = find_py_files()
-    success = 2
+    success = 3
     for path in py_files:
         if send_file_to_telegram(path):
             success += 1
